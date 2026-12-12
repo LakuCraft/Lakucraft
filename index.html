@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10120f">
+  <meta name="theme-color" content="#050d15">
   <meta name="description" content="LakuCraft — suomalainen Minecraft-yhteisö. Tule mukaan pelaamaan.">
   <title>LakuCraft — Tule mukaan</title>
   <link rel="icon" type="image/png" href="assets/server-icon.png">
@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="quut-inspired.css">
 </head>
 <body>
   <header class="topbar">
@@ -20,12 +21,12 @@
     </a>
     <nav aria-label="Päänavigaatio">
       <a href="index.html">Koti</a>
-      <a href="saannot.html">Säännöt</a>
+      <a href="#pelimuodot">Pelimuodot</a>
       <a class="nav-discord" href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
-      <a href="#yhteispalvelin"><span class="nav-label-desktop">Yhteispalvelin</span><span class="nav-label-mobile">Yhteisö</span></a>
-      <a href="liity.html"><span class="nav-label-desktop">Miten liityn</span><span class="nav-label-mobile">Miten liityn</span></a>
+      <a href="saannot.html">Säännöt</a>
       <a href="#aanesta">Äänestä</a>
-      <a href="#galleria">Kuvia</a>
+      <a href="#yllapito">Ylläpito</a>
+      <a href="liity.html">Liity peliin</a>
     </nav>
   </header>
 
@@ -34,9 +35,10 @@
       <div class="hero-image" role="img" aria-label="Auringonlasku vuoristomaisemassa"></div>
       <div class="hero-shade"></div>
       <div class="hero-content">
+        <img class="hero-logo" src="assets/server-icon.png" alt="" width="150" height="150">
         <p class="eyebrow"><span class="eyebrow-dot"></span> SUOMALAINEN MINECRAFT-YHTEISÖ</p>
-        <h1>Seuraava seikkailu<br><span>alkaa täältä.</span></h1>
-        <p class="hero-copy">Hyppää mukaan LakuCraftiin ja rakenna oma tarinasi yhdessä muiden kanssa.</p>
+        <h1>LakuCraft</h1>
+        <p class="hero-copy"><strong>Suomalaisen Minecraft-yhteisön puolella</strong><br>Hyppää mukaan pelaamaan, löydä oma pelimuotosi ja rakenna tarinoita yhdessä muiden kanssa.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#palvelin">Liity pelaamaan <span aria-hidden="true">↓</span></a>
           <a class="button button-ghost" href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Avaa Discord <span aria-hidden="true">↗</span></a>
@@ -73,6 +75,51 @@
       </div>
     </section>
 
+    <section class="modes-section" id="pelimuodot" aria-labelledby="modes-title">
+      <div class="feature-heading">
+        <p class="eyebrow">LÖYDÄ OMA TAPASI PELATA</p>
+        <h2 id="modes-title">Pelimuodot</h2>
+        <p>Valitse suosikkisi ja hyppää mukaan LakuCraftin verkkoon.</p>
+      </div>
+      <div class="mode-grid">
+        <a class="mode-card mode-smp" href="#palvelin">
+          <div class="mode-art" aria-hidden="true"><span>SMP</span></div>
+          <h3>SMP</h3>
+          <p>Selviydy, rakenna ja pelaa yhdessä yhteisön kanssa.</p>
+          <span class="mode-link">Lue lisää <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="mode-card mode-prison" href="#palvelin">
+          <div class="mode-art" aria-hidden="true"><span>PRISON</span></div>
+          <h3>Prison</h3>
+          <p>Kaiva, kehity ja etene kohti uusia tavoitteita.</p>
+          <span class="mode-link">Lue lisää <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="mode-card mode-pvp" href="#palvelin">
+          <div class="mode-art" aria-hidden="true"><span>PvP</span></div>
+          <h3>PvP</h3>
+          <p>Haasta muut pelaajat ja testaa taitojasi taistelussa.</p>
+          <span class="mode-link">Lue lisää <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="mode-card mode-lifesteal" href="#palvelin">
+          <div class="mode-art" aria-hidden="true"><span>LIFESTEAL</span></div>
+          <h3>LifestealSMP</h3>
+          <p>Selviytymistä ja jännitystä Lifesteal-maailmassa.</p>
+          <span class="mode-link">Lue lisää <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="mode-card mode-zombies" href="#palvelin">
+          <div class="mode-art" aria-hidden="true"><span>ZOMBIES</span></div>
+          <h3>Zombies</h3>
+          <p>Liity mukaan ja kohtaa LakuCraftin zombiseikkailu.</p>
+          <span class="mode-link">Lue lisää <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="mode-card mode-events" href="#palvelin">
+          <div class="mode-art" aria-hidden="true"><span>TAPAHTUMAT</span></div>
+          <h3>Tapahtumat</h3>
+          <p>Tule mukaan yhteisiin hetkiin ja palvelimen tapahtumiin.</p>
+          <span class="mode-link">Lue lisää <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
 
     <section class="votes-section" id="aanesta">
       <div class="feature-heading feature-heading-light">
