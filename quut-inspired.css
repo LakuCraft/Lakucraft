@@ -312,6 +312,35 @@ a { color: inherit; }
   line-height: 1.75;
 }
 
+.rank-tiers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 26px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rank-tier {
+  padding: 18px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #0a1723;
+}
+
+.rank-tier h3 {
+  margin: 0 0 8px;
+  color: #f5f9fd;
+  font: 800 16px Manrope, sans-serif;
+}
+
+.rank-info-card .rank-tier p {
+  margin: 0;
+  color: #69caff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
 .site-footer {
   display: block;
   padding: 58px clamp(24px, 10vw, 150px) 25px;
@@ -435,6 +464,7 @@ a { color: inherit; }
   .footer-brand { grid-column: 1 / -1; }
   .footer-bottom { flex-direction: column; }
   .rank-info-section { padding: 55px 20px; }
+  .rank-tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .server-stats { grid-template-columns: 1fr; }
   .server-stats>div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .server-stats strong { margin-top: 0; text-align: right; }
