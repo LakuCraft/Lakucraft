@@ -37,7 +37,7 @@
         <h1 class="page-title">Säännöt</h1>
         <p>Säännöt koskevat kaikkia pelaajia. Jos huomaat ongelman, ota yhteyttä ylläpitoon Discordissa.</p>
       </div>
-      <h2 class="rules-category-title">Minecraft-palvelimen säännöt</h2>
+      <h2 class="rules-category-title" id="saannot">Minecraft-palvelimen säännöt</h2>
       <div class="rules-grid">
         <article class="rule-card"><span>01</span><div><h3>Pelaa reilusti</h3><p>Älä käytä palvelimella epäreiluja etuja.</p></div></article>
         <article class="rule-card"><span>02</span><div><h3>Voicechat</h3><p>Voicechatissa ei saa soittaa musiikkia eikä käyttää voice changeria.</p></div></article>
@@ -62,10 +62,38 @@
       </div>
       <p class="rules-note">Sääntörikkomuksiin puututaan ylläpidon toimesta.</p>
       <a class="rules-discord-link" href="https://discord.com/channels/1528156730553532507/1528159563696836779" target="_blank" rel="noopener noreferrer">Avaa sääntökanava Discordissa <span aria-hidden="true">↗</span></a>
+
+      <section class="rules-legal-section" id="kayttoehdot">
+        <h2>Käyttöehdot</h2>
+        <p>LakuCraftin palvelua käyttäessäsi sitoudut noudattamaan yllä olevia palvelimen ja Discordin sääntöjä. Ylläpito voi päivittää palvelua ja sääntöjä sekä rajoittaa palvelun käyttöä sääntörikkomusten vuoksi.</p>
+      </section>
+      <section class="rules-legal-section" id="tietosuoja">
+        <h2>Tietosuojaseloste</h2>
+        <p>Tämä staattinen verkkosivusto ei pyydä käyttäjätiliä eikä tallenna sivustolle lomakkeella henkilötietoja. Palvelimen tila haetaan mcsrvstat.us-palvelusta, fontit Google Fontsista ja skinikuvat SkinRender-palvelusta; näiden palveluiden käytössä tietoja käsitellään niiden omien tietosuojakäytäntöjen mukaisesti. Ulkoiset Discord-linkit avautuvat Discordiin. Osoitteen kopiointi tapahtuu selaimessasi vasta, kun painat kopiointipainiketta.</p>
+      </section>
     </section>
   </main>
 
-  <footer><a class="footer-brand" href="index.html">LAKUCRAFT</a><span>Minecraft-yhteisö, jossa seikkailut syntyvät yhdessä.</span><span>© <span id="year"></span> LakuCraft</span></footer>
+  <footer class="site-footer">
+    <div class="footer-layout">
+      <a class="footer-brand" href="index.html">LAKUCRAFT</a>
+      <nav class="footer-column" aria-label="Linkkejä">
+        <h2>Linkkejä</h2>
+        <a href="index.html#arvot" title="Arvojen ja kaupan ajantasaiset tiedot Discordissa">Kauppa</a>
+        <a href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Discord <span aria-hidden="true">↗</span></a>
+        <a href="index.html#yllapito">Ylläpito</a>
+        <a href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Hae ylläpitoon <span aria-hidden="true">↗</span></a>
+        <a href="https://discord.gg/cD8DBC7NC" target="_blank" rel="noopener noreferrer">Rangaistuksen lievennys <span aria-hidden="true">↗</span></a>
+        <a href="index.html#arvot">Miten saa arvoja?</a>
+      </nav>
+      <nav class="footer-column" aria-label="Oikeudelliset tiedot">
+        <h2>Oikeudelliset tiedot</h2>
+        <a href="#kayttoehdot">Käyttöehdot</a>
+        <a href="#tietosuoja">Tietosuojaseloste</a>
+      </nav>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> LakuCraft. Kaikki oikeudet pidätetään.</span><span>Minecraft-yhteisö, jossa seikkailut syntyvät yhdessä.</span></div>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>

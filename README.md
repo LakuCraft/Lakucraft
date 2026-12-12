@@ -24,3 +24,5 @@ Sivun voi esikatsella avaamalla `index.html` selaimessa.
 Etusivun äänestysnapit luetaan `config.js`-tiedostosta. Ylläpito esitellään etusivulla, jossa on myös `assets/lakucraft-pelikuva-joulu.png`-kuvaa käyttävä kuvagalleria. Liittymissivulla on ohje Simple Voice Chat -asiakasmodin lataamiseen. Osoitteen kopiointi näyttää onnistumisviestin; etusivun ja liittymissivun osoite tulee `serverAddress`-asetuksesta.
 
 Sivuston tumma, sinisävyinen ulkoasu ja etusivun pelimuotokortit määritellään `quut-inspired.css`-tiedostossa. Pelimuotokorttien linkit vievät palvelinosoitteen ja liittymisohjeiden luo.
+
+Kaikilla sivuilla on yhteinen alatunniste. Kauppa- ja arvo-ohjeet, ylläpitohakemus sekä rangaistuksen lievennyspyyntö ohjaavat tällä hetkellä Discordiin, koska erillisiä verkkokaupan ja hakemusten osoitteita ei ole asetettu. Arvojen ajantasaiset tiedot löytyvät etusivun "Miten saa arvoja?" -osiosta. Käyttöehdot ja tietosuojaseloste ovat sääntösivun alaosassa.

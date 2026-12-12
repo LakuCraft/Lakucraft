@@ -284,23 +284,117 @@ a { color: inherit; }
 .discord-banner { border-top: 1px solid var(--line); background: linear-gradient(120deg, #0d2030, #07121d); color: #f4f8fc; }
 .discord-banner p:not(.eyebrow) { color: var(--muted); }
 
-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  padding: 28px clamp(24px, 10vw, 150px);
+.rank-info-section {
+  padding: 70px 24px;
+  background: #0a1723;
+}
+
+.rank-info-card {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 42px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-raised);
+  text-align: center;
+}
+
+.rank-info-card h2 {
+  margin: 12px 0;
+  color: #f5f9fd;
+  font: 800 clamp(28px, 4vw, 40px)/1.15 Manrope, sans-serif;
+}
+
+.rank-info-card p:not(.eyebrow) {
+  margin: 0 auto 22px;
+  max-width: 560px;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.site-footer {
+  display: block;
+  padding: 58px clamp(24px, 10vw, 150px) 25px;
   border-top: 1px solid var(--line);
   background: #050d15;
   color: var(--muted);
+}
+
+.footer-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(180px, .75fr) minmax(180px, .75fr);
+  gap: 42px;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding-bottom: 42px;
+}
+
+.footer-brand {
+  align-self: start;
+  color: #f1f7fc;
+  font: 800 21px Manrope, sans-serif;
+  text-decoration: none;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.footer-column h2 {
+  margin: 0 0 6px;
+  color: #9baabc;
+  font: 800 11px Manrope, sans-serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.footer-column a {
+  color: #d3deea;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color .18s ease;
+}
+
+.footer-column a:hover { color: #69caff; }
+.footer-column a span { color: #69caff; }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: #9baabc;
   font-size: 12px;
 }
 
-.footer-brand { color: #f1f7fc; font: 800 17px Manrope, sans-serif; text-decoration: none; }
 .toast { border: 1px solid var(--line); border-radius: 9px; background: #102333; color: #f1f7fc; }
 .inner-page .topbar { background: rgba(5, 13, 21, .96); }
 .inner-page .standalone-page { background: #07121d; }
 .inner-page .join-section { min-height: 56vh; }
+.rules-legal-section {
+  max-width: 1000px;
+  margin: 56px auto 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.rules-legal-section h2 {
+  color: #f5f9fd;
+  font: 800 22px Manrope, sans-serif;
+}
+
+.rules-legal-section p {
+  max-width: 850px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
 
 @media (max-width: 900px) {
   .topbar { padding-right: 22px; padding-left: 22px; }
@@ -337,7 +431,10 @@ footer {
   .steps-grid, .rules-grid, .partnership-steps { grid-template-columns: 1fr; }
   .staff-card { min-height: 170px; }
   .discord-banner { align-items: flex-start; flex-direction: column; padding: 55px 22px; }
-  footer { align-items: flex-start; flex-direction: column; gap: 10px; padding: 24px 20px; }
+  .footer-layout { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; }
+  .rank-info-section { padding: 55px 20px; }
   .server-stats { grid-template-columns: 1fr; }
   .server-stats>div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .server-stats strong { margin-top: 0; text-align: right; }
