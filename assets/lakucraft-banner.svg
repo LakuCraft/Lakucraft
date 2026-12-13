@@ -60,7 +60,7 @@
     <path d="M60 86h566" stroke="#e6bb7c" stroke-opacity=".66" stroke-width="2"/>
     <circle cx="60" cy="111" r="4" fill="#f0bc71"/>
     <text x="78" y="118" fill="#f0e7d6" font-family="Manrope, Avenir Next, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="5">SUOMALAINEN MINECRAFT-YHTEISÖ</text>
-    <text x="60" y="164" fill="#d2c8b7" font-family="Manrope, Avenir Next, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="2">RAKENNA OMA TARINASI</text>
+    <text x="60" y="164" fill="#d2c8b7" font-family="Manrope, Avenir Next, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="2">OMA TARINA</text>
   </g>
 
   <g transform="translate(1337 355)" opacity=".88">
