@@ -21,8 +21,8 @@ Valmis staattinen sivusto GitHub Pagesiin. Sivusto toimii ilman build-työkaluja
 
 Sivun voi esikatsella avaamalla `index.html` selaimessa.
 
-Etusivun äänestysnapit luetaan `config.js`-tiedostosta. Ylläpito esitellään etusivulla, jossa on myös `assets/lakucraft-pelikuva-joulu.png`-kuvaa käyttävä kuvagalleria. Liittymissivulla on ohje Simple Voice Chat -asiakasmodin lataamiseen. Osoitteen kopiointi näyttää onnistumisviestin; etusivun ja liittymissivun osoite tulee `serverAddress`-asetuksesta.
+Etusivun äänestysnapit luetaan `config.js`-tiedostosta. Ylläpito esitellään etusivulla, jossa on myös `assets/lakucraft-pelikuva-joulu.png`-kuvaa käyttävä kuvagalleria. Palvelimen osoite ja tilatiedot näkyvät vain `liity.html`-liittymissivulla; osoite kopioidaan `config.js`-tiedoston `serverAddress`-asetuksesta. Liittymissivulla on myös ohje Simple Voice Chat -asiakasmodin lataamiseen.
 
-Sivuston tumma, sinisävyinen ulkoasu ja etusivun pelimuotokortit määritellään `quut-inspired.css`-tiedostossa. Pelimuotokorttien linkit vievät palvelinosoitteen ja liittymisohjeiden luo.
+Sivuston tumma, sinisävyinen ulkoasu määritellään `quut-inspired.css`-tiedostossa. Etusivulla ei näytetä pelimuotoja tai palvelimen IP-osoitetta; liittymisohjeet ja osoite löytyvät `liity.html`-sivulta.
 
 Kaikilla sivuilla on yhteinen alatunniste. Kauppa- ja arvo-ohjeet, ylläpitohakemus sekä rangaistuksen lievennyspyyntö ohjaavat tällä hetkellä Discordiin, koska erillisiä verkkokaupan ja hakemusten osoitteita ei ole asetettu. Arvojen ajantasaiset tiedot löytyvät etusivun "Miten saa arvoja?" -osiosta. Käyttöehdot ja tietosuojaseloste ovat sääntösivun alaosassa.
