@@ -2,6 +2,8 @@
 // Älä laita tähän salasanoja tai API-avaimia.
 window.LAKUCRAFT_CONFIG = {
   serverAddress: "LakuCraft.coldmc.lol",
+  // Bedrock käyttää samaa osoitetta, mutta portti ilmoitetaan myöhemmin.
+  bedrockPort: "",
   recommendedMinecraftVersion: "1.21.11+",
   voteLinks: [
     { label: "MinecraftServers.org", url: "https://minecraftservers.org/server/690832" },
