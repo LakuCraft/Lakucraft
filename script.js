@@ -13,9 +13,9 @@ const statusBadge = document.getElementById("server-status-badge");
 const statusText = document.getElementById("server-status-text");
 const playerCount = document.getElementById("player-count");
 const serverVersion = document.getElementById("server-version");
-if (serverVersion) serverVersion.textContent = config.recommendedMinecraftVersion || "1.21.11+";
+if (serverVersion) serverVersion.textContent = config.minimumMinecraftVersion || "1.21.11+";
 const faqServerVersion = document.getElementById("faq-server-version");
-if (faqServerVersion) faqServerVersion.textContent = config.recommendedMinecraftVersion || "1.21.11+";
+if (faqServerVersion) faqServerVersion.textContent = config.minimumMinecraftVersion || "1.21.11+";
 
 async function loadServerStatus() {
   if (!statusPill || !address) return;
