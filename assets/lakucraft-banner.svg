@@ -28,14 +28,6 @@
     <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="30"/>
     </filter>
-    <filter id="grain">
-      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" stitchTiles="stitch"/>
-      <feColorMatrix type="saturate" values="0"/>
-      <feComponentTransfer>
-        <feFuncA type="table" tableValues="0 .08"/>
-      </feComponentTransfer>
-      <feBlend in="SourceGraphic" mode="soft-light"/>
-    </filter>
     <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
       <stop stop-color="#111713" stop-opacity=".75"/>
       <stop offset=".48" stop-color="#111713" stop-opacity=".32"/>
@@ -61,10 +53,6 @@
   <path d="M0 479c181-20 312 19 474 0s293-2 423 9 284-26 414-8 193 13 289-2" fill="none" stroke="#d89a57" stroke-opacity=".23" stroke-width="2"/>
 
   <rect width="1600" height="560" rx="26" fill="url(#shade)"/>
-  <g filter="url(#grain)" opacity=".38">
-    <rect width="1600" height="560" rx="26" fill="#fff"/>
-  </g>
-
   <g transform="translate(142 174)">
     <path d="M4 13h8v8H4zm16 0h8v8h-8zM4 29h8v8H4zm16 0h8v8h-8z" fill="#e8b66e" opacity=".9"/>
     <path d="M12 5h8v8h-8zm0 32h8v8h-8z" fill="#91a07b" opacity=".9"/>
