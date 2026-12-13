@@ -486,6 +486,16 @@ a { color: inherit; }
   backdrop-filter: blur(12px);
 }
 
+.hero-server-address-bedrock {
+  right: auto;
+  left: clamp(16px, 6vw, 96px);
+}
+
+.hero-server-port {
+  color: #b8c5d1;
+  font-size: 10px;
+}
+
 .hero-server-label {
   color: #9edbff;
   font-size: 9px;
@@ -540,6 +550,12 @@ a { color: inherit; }
     right: 14px;
     bottom: 14px;
     padding: 9px 11px;
+  }
+
+  .hero-server-address-bedrock {
+    right: 14px;
+    left: 14px;
+    bottom: 92px;
   }
 
   .hero-server-row { gap: 7px; }

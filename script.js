@@ -1,5 +1,7 @@
 const config = window.LAKUCRAFT_CONFIG || {};
 const address = (config.serverAddress || "").trim();
+const bedrockAddressElement = document.getElementById("bedrock-address");
+const bedrockPortElement = document.getElementById("bedrock-port");
 const addressElement = document.getElementById("server-address");
 const copyButton = document.getElementById("copy-address");
 const note = document.getElementById("address-note");
@@ -39,6 +41,13 @@ async function loadServerStatus() {
 }
 
 loadServerStatus();
+
+if (bedrockAddressElement) {
+  bedrockAddressElement.textContent = address || "Osoitetta ei ole asetettu";
+}
+if (bedrockPortElement && config.bedrockPort) {
+  bedrockPortElement.textContent = `Portti: ${config.bedrockPort}`;
+}
 
 const voteLinksElement = document.getElementById("vote-links");
 if (voteLinksElement && Array.isArray(config.voteLinks)) {
