@@ -410,10 +410,13 @@ a { color: inherit; }
 }
 
 .info-page { padding-bottom: 70px; }
-.info-intro, .info-section, .info-staff { width: min(900px, calc(100% - 48px)); margin-right: auto; margin-left: auto; }
-.info-intro { padding: 66px 0 38px; }
-.info-intro h1 { margin: 12px 0; font: 800 clamp(38px, 6vw, 58px) Manrope, sans-serif; }
-.info-intro>p:last-child, .info-staff p:not(.eyebrow) { color: var(--muted); line-height: 1.7; }
+.info-intro { display: flex; align-items: center; min-height: 300px; padding: 64px max(24px, calc((100% - 900px) / 2)); border-bottom: 1px solid var(--line); background: linear-gradient(90deg, rgba(5, 13, 21, .94), rgba(5, 13, 21, .65) 58%, rgba(5, 13, 21, .48)), linear-gradient(0deg, rgba(5, 13, 21, .5), transparent 70%), url("assets/lakucraft-sunset.png") center 48% / cover; }
+.info-intro-content { display: flex; align-items: center; gap: 22px; width: min(900px, 100%); }
+.info-intro-content>img { flex: 0 0 76px; width: 76px; height: 76px; border: 1px solid rgba(126, 207, 255, .36); border-radius: 16px; box-shadow: 0 10px 32px rgba(0, 0, 0, .3); }
+.info-intro .eyebrow { margin-bottom: 8px; color: #81d1ff; }
+.info-intro h1 { margin: 0 0 8px; font: 800 clamp(38px, 6vw, 58px) Manrope, sans-serif; }
+.info-intro-content>div>p:last-child, .info-staff p:not(.eyebrow) { margin-bottom: 0; color: #d3e2ef; line-height: 1.7; }
+.info-section, .info-staff { width: min(900px, calc(100% - 48px)); margin-right: auto; margin-left: auto; }
 .info-section { padding: 28px 0; }
 .info-heading { margin-bottom: 20px; }
 .info-heading h2, .info-staff h2 { margin: 8px 0 0; font: 800 clamp(23px, 3.5vw, 32px) Manrope, sans-serif; }
@@ -471,8 +474,10 @@ a { color: inherit; }
   .server-stats { grid-template-columns: 1fr; }
   .server-stats>div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
   .server-stats strong { margin-top: 0; text-align: right; }
-  .info-intro, .info-section, .info-staff { width: calc(100% - 40px); }
-  .info-intro { padding-top: 52px; }
+  .info-intro { min-height: 230px; padding: 48px 20px; }
+  .info-intro-content { gap: 16px; }
+  .info-intro-content>img { flex-basis: 58px; width: 58px; height: 58px; border-radius: 12px; }
+  .info-section, .info-staff { width: calc(100% - 40px); }
   .info-staff { align-items: flex-start; flex-direction: column; padding: 23px; }
 }
 
