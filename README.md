@@ -27,4 +27,6 @@ Palvelimen live-tila, IP-osoitteet ja usein kysytyt kysymykset löytyvät `info.
 
 Sivuston tumma, sinisävyinen ulkoasu määritellään `quut-inspired.css`-tiedostossa. Etusivulla ei näytetä pelimuotoja, äänestystä, galleriaa tai ylläpitotiimiä. Yhteisösisältö löytyy `yhteiso.html`-sivulta ja tarkemmat liittymisohjeet `liity.html`-sivulta.
 
+Hakukoneita varten sivustolla on `robots.txt`, `sitemap.xml`, sivukohtaiset metatiedot ja etusivun rakenteinen WebSite-tieto. Sivuston voi lisätä Google Search Consoleen indeksointipyynnön nopeuttamiseksi; hakutuloksiin pääsyä tai sijoitusta ei voi taata.
+
 Kaikilla sivuilla on yhteinen alatunniste. Kauppa- ja arvo-ohjeet, ylläpitohakemus sekä rangaistuksen lievennyspyyntö ohjaavat tällä hetkellä Discordiin, koska erillisiä verkkokaupan ja hakemusten osoitteita ei ole asetettu. Arvojen ajantasaiset tiedot löytyvät etusivun "Miten saa arvoja?" -osiosta. Käyttöehdot ja tietosuojaseloste ovat sääntösivun alaosassa.
