@@ -418,13 +418,12 @@ a { color: inherit; }
 }
 
 @media (max-width: 680px) {
-  html { scroll-padding-top: 70px; }
-  .topbar { height: 68px; gap: 14px; padding: 0 16px; }
+  html { scroll-padding-top: 96px; }
+  .topbar { height: auto; min-height: 68px; flex-direction: column; justify-content: center; gap: 8px; padding: 8px 16px; }
   .brand { gap: 8px; font-size: 16px; }
   .brand img { width: 32px; height: 32px; }
   .brand span { display: inline; }
-  .topbar nav { justify-content: flex-start; gap: 16px; overflow-x: auto; font-size: 11px; scrollbar-width: none; }
-  .topbar nav::-webkit-scrollbar { display: none; }
+  .topbar nav { position: static; width: 100%; justify-content: center; flex-wrap: wrap; gap: 8px 16px; overflow: visible; font-size: 11px; transform: none; }
   .topbar nav>a { display: inline-flex!important; }
   .hero { min-height: 690px; min-height: max(690px, calc(100svh - 68px)); }
   .hero-content { padding: 55px 20px 60px; }
