@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title description">
+  <title id="title">LakuCraft — suomalainen Minecraft-yhteisö</title>
+  <desc id="description">LakuCraftin kullanhohtoinen banneri ilta-auringon, vuorten ja metsän keskellä.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111814"/>
+      <stop offset=".48" stop-color="#283027"/>
+      <stop offset="1" stop-color="#563c25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="35%" r="62%">
+      <stop offset="0" stop-color="#f2ba69" stop-opacity=".8"/>
+      <stop offset=".3" stop-color="#ce8349" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#1b241e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffe2a1"/>
+      <stop offset="1" stop-color="#e89a52"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff5df"/>
+      <stop offset=".58" stop-color="#f4d39b"/>
+      <stop offset="1" stop-color="#e8ad64"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#394337"/>
+      <stop offset="1" stop-color="#17201a"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .08"/>
+      </feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="soft-light"/>
+    </filter>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#111713" stop-opacity=".75"/>
+      <stop offset=".48" stop-color="#111713" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#111713" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="560" rx="26" fill="url(#sky)"/>
+  <rect width="1600" height="560" rx="26" fill="url(#glow)"/>
+  <circle cx="1240" cy="210" r="115" fill="#efb967" opacity=".28" filter="url(#soft-glow)"/>
+  <circle cx="1240" cy="210" r="77" fill="url(#sun)" opacity=".92"/>
+
+  <path d="M0 370 160 300l112 39 150-145 128 126 116-89 126 105 145-190 133 119 100-77 126 100 104-31v303H0Z" fill="#29332b" opacity=".84"/>
+  <path d="m285 339 137-145 82 80-37-15-45 3-37-17-44 36-25 46Z" fill="#a5a18a" opacity=".46"/>
+  <path d="m791 323 145-177 116 104-42-13-43 8-39-22-40 23-43 4Z" fill="#b9a98b" opacity=".48"/>
+  <path d="m1118 299 120-111 109 88-38-8-28 10-35-16-30 20-40 3Z" fill="#bda47d" opacity=".4"/>
+  <path d="M0 402 166 330l125 48 110-71 149 79 120-86 143 90 134-86 127 48 127-77 99 59v226H0Z" fill="url(#ridge)"/>
+
+  <g fill="#121b15" opacity=".9">
+    <path d="m38 405 30-92 30 92h-19v37H57v-37Zm92 9 23-72 24 72h-15v28h-17v-28Zm116-7 32-98 33 98h-20v39h-25v-39Zm499 8 26-80 27 80h-17v35h-19v-35Zm84-9 37-113 38 113h-23v49h-28v-49Zm397 5 31-96 32 96h-20v42h-23v-42Zm103 4 25-77 26 77h-16v35h-19v-35Z"/>
+  </g>
+  <path d="M0 448c180-27 286 21 436-2s249-5 379 7 261-31 404-7 254 18 381-5v119H0Z" fill="#101914" opacity=".93"/>
+  <path d="M0 479c181-20 312 19 474 0s293-2 423 9 284-26 414-8 193 13 289-2" fill="none" stroke="#d89a57" stroke-opacity=".23" stroke-width="2"/>
+
+  <rect width="1600" height="560" rx="26" fill="url(#shade)"/>
+  <g filter="url(#grain)" opacity=".38">
+    <rect width="1600" height="560" rx="26" fill="#fff"/>
+  </g>
+
+  <g transform="translate(142 174)">
+    <path d="M4 13h8v8H4zm16 0h8v8h-8zM4 29h8v8H4zm16 0h8v8h-8z" fill="#e8b66e" opacity=".9"/>
+    <path d="M12 5h8v8h-8zm0 32h8v8h-8z" fill="#91a07b" opacity=".9"/>
+    <text x="54" y="58" fill="url(#wordmark)" font-family="Manrope, Avenir Next, Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="3">LAKU<tspan fill="#f3d9aa" font-weight="500">CRAFT</tspan></text>
+    <path d="M60 86h566" stroke="#e6bb7c" stroke-opacity=".66" stroke-width="2"/>
+    <circle cx="60" cy="111" r="4" fill="#f0bc71"/>
+    <text x="78" y="118" fill="#f0e7d6" font-family="Manrope, Avenir Next, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="5">SUOMALAINEN MINECRAFT-YHTEISÖ</text>
+    <text x="60" y="164" fill="#d2c8b7" font-family="Manrope, Avenir Next, Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="2">RAKENNA OMA TARINASI</text>
+  </g>
+
+  <g transform="translate(1337 355)" opacity=".88">
+    <path d="m0 28 54-31 54 31v62l-54 31L0 90Z" fill="#202c23" stroke="#e3b46e" stroke-width="2"/>
+    <path d="m0 28 54 31 54-31M54 59v62" fill="none" stroke="#e3b46e" stroke-opacity=".78" stroke-width="2"/>
+    <path d="m24 37 30-18 29 18-29 17Z" fill="#e2ad65" opacity=".86"/>
+    <path d="m24 37 30 17v30L24 67Zm59 0L54 54v30l29-17Z" fill="#8b9b74" opacity=".88"/>
+    <path d="m54 59 12 7v15l-12 7-12-7V66Z" fill="#26372a" stroke="#d5aa6b" stroke-opacity=".65"/>
+  </g>
+
+  <path d="M62 64h70M62 64v54M1538 496h-70m70 0v-54" fill="none" stroke="#e9c58c" stroke-opacity=".55" stroke-width="2"/>
+</svg>
