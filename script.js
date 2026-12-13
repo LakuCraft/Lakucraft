@@ -2,6 +2,7 @@ const config = window.LAKUCRAFT_CONFIG || {};
 const address = (config.serverAddress || "").trim();
 const bedrockAddressElement = document.getElementById("bedrock-address");
 const bedrockPortElement = document.getElementById("bedrock-port");
+const bedrockCopyButton = document.getElementById("copy-bedrock-address");
 const addressElement = document.getElementById("server-address");
 const copyButton = document.getElementById("copy-address");
 const note = document.getElementById("address-note");
@@ -45,6 +46,9 @@ loadServerStatus();
 if (bedrockAddressElement) {
   bedrockAddressElement.textContent = address || "Osoitetta ei ole asetettu";
 }
+if (bedrockCopyButton && address) {
+  bedrockCopyButton.disabled = false;
+}
 if (bedrockPortElement && config.bedrockPort) {
   bedrockPortElement.textContent = `Portti: ${config.bedrockPort}`;
 }
@@ -80,6 +84,20 @@ copyButton?.addEventListener("click", async () => {
     toast.textContent = "Kopioitu! Palvelimen osoite on leikepöydällä.";
   } catch {
     toast.textContent = `Palvelimen osoite: ${address}`;
+  }
+  if (toast) {
+    toast.classList.add("visible");
+    window.setTimeout(() => toast.classList.remove("visible"), 2400);
+  }
+});
+
+bedrockCopyButton?.addEventListener("click", async () => {
+  if (!address) return;
+  try {
+    await navigator.clipboard.writeText(address);
+    toast.textContent = "Kopioitu! Bedrock-palvelimen osoite on leikepöydällä.";
+  } catch {
+    toast.textContent = `Bedrock-palvelimen osoite: ${address}`;
   }
   if (toast) {
     toast.classList.add("visible");
