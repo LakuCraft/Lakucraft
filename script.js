@@ -14,6 +14,8 @@ const statusText = document.getElementById("server-status-text");
 const playerCount = document.getElementById("player-count");
 const serverVersion = document.getElementById("server-version");
 if (serverVersion) serverVersion.textContent = config.recommendedMinecraftVersion || "1.21.11+";
+const faqServerVersion = document.getElementById("faq-server-version");
+if (faqServerVersion) faqServerVersion.textContent = config.recommendedMinecraftVersion || "1.21.11+";
 
 async function loadServerStatus() {
   if (!statusPill || !address) return;
@@ -51,6 +53,10 @@ if (bedrockCopyButton && address) {
 }
 if (bedrockPortElement && config.bedrockPort) {
   bedrockPortElement.textContent = `Portti: ${config.bedrockPort}`;
+}
+const bedrockFaqAnswer = document.getElementById("bedrock-faq-answer");
+if (bedrockFaqAnswer && config.bedrockPort) {
+  bedrockFaqAnswer.textContent = `Bedrock käyttää samaa palvelinosoitetta. Portti on ${config.bedrockPort}.`;
 }
 
 const voteLinksElement = document.getElementById("vote-links");

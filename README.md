@@ -23,6 +23,8 @@ Sivun voi esikatsella avaamalla `index.html` selaimessa.
 
 Äänestysnapit luetaan `config.js`-tiedostosta. Äänestys, kuvagalleria ja ylläpitotiimin esittely löytyvät `yhteiso.html`-sivulta. Palvelimen IP näytetään kopioitavana etusivun alakulmassa ja liittymissivun osoitekortissa; osoite tulee `config.js`-tiedoston `serverAddress`-asetuksesta. Liittymissivulla on myös ohje Simple Voice Chat -asiakasmodin lataamiseen.
 
+Palvelimen live-tila, IP-osoitteet ja usein kysytyt kysymykset löytyvät `info.html`-sivulta. Tiedot käyttävät `config.js`-tiedoston palvelinasetuksia.
+
 Sivuston tumma, sinisävyinen ulkoasu määritellään `quut-inspired.css`-tiedostossa. Etusivulla ei näytetä pelimuotoja, äänestystä, galleriaa tai ylläpitotiimiä. Yhteisösisältö löytyy `yhteiso.html`-sivulta ja tarkemmat liittymisohjeet `liity.html`-sivulta.
 
 Kaikilla sivuilla on yhteinen alatunniste. Kauppa- ja arvo-ohjeet, ylläpitohakemus sekä rangaistuksen lievennyspyyntö ohjaavat tällä hetkellä Discordiin, koska erillisiä verkkokaupan ja hakemusten osoitteita ei ole asetettu. Arvojen ajantasaiset tiedot löytyvät etusivun "Miten saa arvoja?" -osiosta. Käyttöehdot ja tietosuojaseloste ovat sääntösivun alaosassa.
